@@ -1,4 +1,4 @@
 kafka-python==2.0.2
 fastapi[all]==0.100.1
-python-dotenv==1.0.0
+python-dotenv==1.2.2
 faker==19.2.0
